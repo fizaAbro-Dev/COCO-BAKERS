@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCO HOMEMADE BAKERS | Product Detail</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background-color: #fff8f2;
+  color: #333;
+  padding-bottom: 50px;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #b5651d;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== PRODUCT DETAIL SECTION ===== */
+.product-detail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+.product-detail img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.product-info {
+  max-width: 400px;
+}
+
+.product-info h2 {
+  font-size: 28px;
+  color: #b5651d;
+  margin-bottom: 20px;
+}
+
+.product-info p.description {
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.product-info p.price {
+  font-size: 20px;
+  font-weight: 600;
+  color: #8c4300;
+  margin-bottom: 20px;
+}
+
+.product-info button {
+  background-color: #b5651d;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background-color: #8c4300;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #b5651d;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width:768px){
+  .product-detail {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-info {
+    max-width: 100%;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>COCO HOMEMADE BAKERS</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sweets.html">Sweets</a>
+    <a href="frozen.html">Frozen</a>
+    <a href="nimco.html">Nimco</a>
+    <a href="giftbox.html">Gift Box</a>
+    <a href="cart.html">Cart 🛒</a>
+  </nav>
+</header>
+
+<section class="product-detail">
+  <img src="https://images.unsplash.com/photo-1604908177441-0169f9d9a6a1?auto=format&fit=crop&w=800&q=80" alt="Gulab Jamun">
+  <div class="product-info">
+    <h2>Gulab Jamun</h2>
+    <p class="description">Delicious soft and juicy Gulab Jamun made with love and traditional recipes. Perfect for celebrations or as a sweet treat anytime. Each piece is soaked in aromatic sugar syrup for ultimate taste.</p>
+    <p class="price">Rs. 600 / kg</p>
+    <button onclick="addToCart('Gulab Jamun')">Add to Cart</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 COCO HOMEMADE BAKERS | All Rights Reserved</p>
+</footer>
+
+<script>
+function addToCart(itemName){
+  alert(itemName + " added to cart!");
+}
+</script>
+
+</body>
+</html>

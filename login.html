@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCO HOMEMADE BAKERS | Login</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background-color: #fff8f2;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ===== LOGIN FORM ===== */
+.login-form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-form h2 {
+  color: #b5651d;
+  margin-bottom: 20px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  background-color: #b5651d;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.login-form button:hover {
+  background-color: #8c4300;
+}
+
+.login-form p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+.login-form p a {
+  color: #b5651d;
+  text-decoration: none;
+}
+.login-form p a:hover {
+  text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<form class="login-form" onsubmit="loginUser(event)">
+  <h2>Login 🔑</h2>
+  <input type="email" id="email" placeholder="Enter your email" required>
+  <input type="password" id="password" placeholder="Enter your password" required>
+  <button type="submit">Login</button>
+  <p>Don't have an account? <a href="register.html">Register here</a></p>
+</form>
+
+<script>
+function loginUser(e){
+  e.preventDefault();
+  const email = document.getElementById('email').value;
+  alert("Logged in as: " + email);
+  // Optional: Redirect to profile or home
+  // window.location.href = "profile.html";
+}
+</script>
+
+</body>
+</html>

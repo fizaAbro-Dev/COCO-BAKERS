@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCO HOMEMADE BAKERS | Cart</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background-color: #fff8f2;
+  color: #333;
+  padding-bottom: 50px;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #b5651d;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+  text-align: center;
+  padding: 40px 0 10px;
+  color: #b5651d;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* ===== CART TABLE ===== */
+.cart-table {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cart-table th, .cart-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-table th {
+  background-color: #b5651d;
+  color: #fff;
+}
+
+.cart-table tr:last-child td {
+  border-bottom: none;
+}
+
+button {
+  background-color: #b5651d;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8c4300;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #b5651d;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width:768px){
+  .cart-table {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>COCO HOMEMADE BAKERS</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sweets.html">Sweets</a>
+    <a href="frozen.html">Frozen</a>
+    <a href="nimco.html">Nimco</a>
+    <a href="giftbox.html">Gift Box</a>
+    <a href="cart.html">Cart 🛒</a>
+  </nav>
+</header>
+
+<h2 class="page-title">Your Cart 🛒</h2>
+
+<table class="cart-table">
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>Price</th>
+      <th>Quantity</th>
+      <th>Total</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gulab Jamun</td>
+      <td>Rs. 600</td>
+      <td>1</td>
+      <td>Rs. 600</td>
+      <td><button onclick="removeItem('Gulab Jamun')">Remove</button></td>
+    </tr>
+    <tr>
+      <td>Ice Cream Cake</td>
+      <td>Rs. 1200</td>
+      <td>1</td>
+      <td>Rs. 1200</td>
+      <td><button onclick="removeItem('Ice Cream Cake')">Remove</button></td>
+    </tr>
+    <tr>
+      <td colspan="3"><strong>Grand Total</strong></td>
+      <td colspan="2"><strong>Rs. 1800</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<div style="text-align:center; margin-top:20px;">
+  <button onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+<footer>
+  <p>© 2025 COCO HOMEMADE BAKERS | All Rights Reserved</p>
+</footer>
+
+<script>
+function removeItem(itemName){
+  alert(itemName + " removed from cart!");
+}
+
+function checkout(){
+  alert("Proceeding to checkout!");
+}
+</script>
+
+</body>
+</html>

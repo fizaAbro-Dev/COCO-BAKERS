@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCO HOMEMADE BAKERS | Home</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background-color: #fff8f2;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #b5651d;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== DROPDOWN MENU ===== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #b5651d;
+  min-width: 150px;
+  z-index: 1000;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+  color: #fff;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #8c4300;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 50px;
+  background-color: rgba(0,0,0,0.5);
+  padding: 15px 25px;
+  border-radius: 10px;
+}
+
+/* ===== CATEGORIES ===== */
+.categories {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #b5651d;
+}
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.category {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px;
+  transition: 0.3s;
+}
+
+.category img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.category:hover {
+  transform: scale(1.05);
+}
+
+.category h3 {
+  padding: 10px;
+  background-color: #b5651d;
+  color: #fff;
+}
+
+/* ===== FEATURED PRODUCTS ===== */
+.featured-products {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.featured-products h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #b5651d;
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.product {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.product img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.product-info h3 {
+  color: #b5651d;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.product-info button {
+  background-color: #b5651d;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background-color: #8c4300;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #b5651d;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #b5651d;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #8c4300;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width:768px){
+  .category-container, .product-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>COCO HOMEMADE BAKERS</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sweets.html">Sweets</a>
+    <a href="frozen.html">Frozen</a>
+    <a href="nimco.html">Nimco</a>
+    <a href="giftbox.html">Gift Box</a>
+    <a href="cart.html">Cart 🛒</a>
+
+    <!-- Dropdown 1 -->
+    <div class="dropdown">
+      <a href="#">More ▼</a>
+      <div class="dropdown-content">
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="blog-post.html">Blogspot</a>
+        <a href="contact.html">Contact</a>
+        <a href="product.html">Product</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+    </div>
+
+    <!-- Dropdown 2 -->
+    <div class="dropdown">
+      <a href="#">Account ▼</a>
+      <div class="dropdown-content">
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="profile.html">Profile</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="return.html">Return</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Freshly Baked Goodness Delivered Daily 🍪</h2>
+</section>
+
+<section class="categories">
+  <h2>Our Specialties</h2>
+  <div class="category-container">
+    <div class="category">
+      <img src="birthday-cake-homemade-ideas.webp" alt="Cakes">
+      <h3>Cakes</h3>
+    </div>
+    <div class="category">
+      <img src="download.jpeg" alt="Cookies">
+      <h3>Cookies</h3>
+    </div>
+    <div class="category">
+      <img src="download (1).jpeg" alt="Cupcakes">
+      <h3>Cupcakes</h3>
+    </div>
+    <div class="category">
+      <img src="download (2).jpeg" alt="Pastries">
+      <h3>Pastries</h3>
+    </div>
+  </div>
+</section>
+
+<section class="featured-products">
+  <h2>Featured Products</h2>
+  <div class="product-container">
+    <div class="product">
+      <img src="download (3).jpeg" alt="Gulab Jamun">
+      <div class="product-info">
+        <h3>Gulab Jamun</h3>
+        <p>Rs. 600 / kg</p>
+        <button onclick="addToCart('Gulab Jamun')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="download (4).jpeg" alt="Barfi">
+      <div class="product-info">
+        <h3>Barfi</h3>
+        <p>Rs. 750 / kg</p>
+        <button onclick="addToCart('Barfi')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="download (5).jpeg" alt="Rasgulla">
+      <div class="product-info">
+        <h3>Rasgulla</h3>
+        <p>Rs. 650 / kg</p>
+        <button onclick="addToCart('Rasgulla')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="download (6).jpeg" alt="Ladoo">
+      <div class="product-info">
+        <h3>Motichoor Ladoo</h3>
+        <p>Rs. 700 / kg</p>
+        <button onclick="addToCart('Motichoor Ladoo')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 COCO HOMEMADE BAKERS | All Rights Reserved</p>
+</footer>
+
+<script>
+function addToCart(itemName){
+  alert(itemName + " added to cart!");
+}
+</script>
+
+</body>
+</html>

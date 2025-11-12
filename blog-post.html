@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCO HOMEMADE BAKERS | Blog Post</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background-color: #fff8f2;
+  color: #333;
+  line-height: 1.6;
+  padding-bottom: 50px;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #b5651d;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+  text-align: center;
+  padding: 40px 20px 20px;
+  color: #b5651d;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* ===== BLOG POST CONTENT ===== */
+.blog-post-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.blog-post-container img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.blog-post-container h2 {
+  color: #b5651d;
+  margin-bottom: 15px;
+}
+
+.blog-post-container p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.blog-post-container button {
+  background-color: #b5651d;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.blog-post-container button:hover {
+  background-color: #8c4300;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #b5651d;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width:768px){
+  .blog-post-container {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>COCO HOMEMADE BAKERS</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sweets.html">Sweets</a>
+    <a href="frozen.html">Frozen</a>
+    <a href="nimco.html">Nimco</a>
+    <a href="giftbox.html">Gift Box</a>
+    <a href="cart.html">Cart 🛒</a>
+  </nav>
+</header>
+
+<h2 class="page-title">Blog Post 📝</h2>
+
+<div class="blog-post-container">
+  <img src="https://images.unsplash.com/photo-1600180758895-0ef5a7f7760b?auto=format&fit=crop&w=800&q=80" alt="Blog Image">
+
+  <h2>Top 5 Homemade Sweets Recipes</h2>
+  <p>Discover the secrets of our most loved homemade sweets! From Gulab Jamun to Barfi, learn how to make them at home with simple steps and fresh ingredients. Perfect for festivals, special occasions, or just a sweet treat for yourself.</p>
+  <p>Our recipes are tried and tested to ensure you get the authentic taste of COCO HOMEMADE BAKERS right in your kitchen. Enjoy baking and delight your family and friends!</p>
+
+  <button onclick="backToBlog()">Back to Blog</button>
+</div>
+
+<footer>
+  <p>© 2025 COCO HOMEMADE BAKERS | All Rights Reserved</p>
+</footer>
+
+<script>
+function backToBlog(){
+  window.location.href = "blog.html";
+}
+</script>
+
+</body>
+</html>

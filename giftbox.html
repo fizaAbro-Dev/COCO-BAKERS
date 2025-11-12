@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COCO HOMEMADE BAKERS | Gift Box</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  background-color: #fff8f2;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #b5651d;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+  text-align: center;
+  padding: 40px 0 10px;
+  color: #b5651d;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* ===== PRODUCTS GRID ===== */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px 20px;
+}
+
+.product {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.product-info h3 {
+  color: #b5651d;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.product-info button {
+  background-color: #b5651d;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background-color: #8c4300;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #b5651d;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width:768px){
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>COCO HOMEMADE BAKERS</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sweets.html">Sweets</a>
+    <a href="frozen.html">Frozen</a>
+    <a href="nimco.html">Nimco</a>
+    <a href="giftbox.html">Gift Box</a>
+    <a href="cart.html">Cart 🛒</a>
+  </nav>
+</header>
+
+<h2 class="page-title">Gift Boxes / Hampers 🎁</h2>
+
+<section class="products">
+  <div class="product">
+    <img src="download (15).jpeg" alt="Assorted Sweets Box">
+    <div class="product-info">
+      <h3>Assorted Sweets Box</h3>
+      <p>Rs. 1500</p>
+      <button onclick="addToCart('Assorted Sweets Box')">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="images (1).jpeg" alt="Premium Chocolate Box">
+    <div class="product-info">
+      <h3>Premium Chocolate Box</h3>
+      <p>Rs. 1800</p>
+      <button onclick="addToCart('Premium Chocolate Box')">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="download (16).jpeg" alt="Festive Hamper">
+    <div class="product-info">
+      <h3>Festive Hamper</h3>
+      <p>Rs. 2000</p>
+      <button onclick="addToCart('Festive Hamper')">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="download (17).jpeg" alt="Chocolate & Nut Box">
+    <div class="product-info">
+      <h3>Chocolate & Nut Box</h3>
+      <p>Rs. 1700</p>
+      <button onclick="addToCart('Chocolate & Nut Box')">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 COCO HOMEMADE BAKERS | All Rights Reserved</p>
+</footer>
+
+<script>
+function addToCart(itemName){
+  alert(itemName + " added to cart!");
+}
+</script>
+
+</body>
+</html>
